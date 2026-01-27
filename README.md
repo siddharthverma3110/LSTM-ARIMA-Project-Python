@@ -37,12 +37,18 @@ This project forecasts the S&P 500 Index using ARIMA and LSTM models. ARIMA mode
 ---
 
 ## 🏆 Key Results
+
 | Model | RMSE |
 |------|-----|
 | LSTM | 83.1 |
 | ARIMA | 68.6 |
 
 - ARIMA had a better forecasting performance than the LSTM model
+
+<p align="center">
+  <img src="https://github.com/siddharthverma3110/LSTM-ARIMA-Project-Python/blob/main/sp500_predictions.png"><br>
+  <em>Figure 1: Forecasts from LSTM and ARIMA models</em>
+</p>
 
 ---
 
